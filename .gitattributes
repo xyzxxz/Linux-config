@@ -1,0 +1,2 @@
+# Linux config files must keep LF line endings regardless of platform
+* text=auto eol=lf
